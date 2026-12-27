@@ -42,6 +42,7 @@ skillhub install catalyst-search
 - `references/` — capabilities, reaction systems
 - `templates/` — GB7714 citation, literature matrix
 - [Acidic OER example](examples/acidic-oer.md) — one published experiment with separate electrode and cell results
+- [Pt/PtNi annealing](examples/ptni-annealing.md) — trace six published conditions from synthesis through TEM, XRD and electrode testing. [Downloadable CSV](examples/ptni-annealing.csv)
 
 ## Pairs with
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — catalyst design guidance skill
@@ -94,6 +95,7 @@ skillhub install catalyst-search
 - `references/` — 能力边界、反应体系
 - `templates/` — GB7714 引用、文献矩阵
 - [酸性 OER 示例](examples/acidic-oer.md) — 区分公开论文中的电极与电解槽结果
+- [Pt/PtNi 退火案例](examples/ptni-annealing.md) — 按六组文献条件核对制备、TEM、XRD 和电极测试结果。[数据 CSV](examples/ptni-annealing.csv)
 
 ## 配套
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — 催化剂设计指导技能

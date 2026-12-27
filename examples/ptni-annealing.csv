@@ -1,0 +1,7 @@
+source_doi,condition_id,evidence_type,material,anneal_C,hold_h,tem_diameter_nm,xrd_lattice_A,ecsa_m2_g_Pt,orr_sa_uA_cm2_Pt
+10.3390/ma11081473,MD18-Pt-150-24,reported_experiment,Pt,150,24,5.06,,8.1,808
+10.3390/ma11081473,MD18-Pt-250-24,reported_experiment,Pt,250,24,,,7.6,561
+10.3390/ma11081473,MD18-Pt-350-24,reported_experiment,Pt,350,24,,,6.1,968
+10.3390/ma11081473,MD18-PtNi-150-24,reported_experiment,PtNi,150,24,3.56,3.917,11.1,1123
+10.3390/ma11081473,MD18-PtNi-250-24,reported_experiment,PtNi,250,24,8.58,3.908,4.8,855
+10.3390/ma11081473,MD18-PtNi-350-24,reported_experiment,PtNi,350,24,,3.906,4.2,1606
