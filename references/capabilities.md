@@ -4,12 +4,12 @@
 > Referenced by `SKILL.md`; defines catalyst-search's capability boundaries for pre-output checks.
 
 ## 可获取 | Obtainable
-- ✅ 开放获取（OA Gold/Green/Hybrid）论文：经 WebFetch 可获取全文
-  - Open-access (OA Gold/Green/Hybrid) papers: full text retrievable via WebFetch
-- ✅ 付费墙内论文：可获取摘要、元数据、DOI（ScienceDirect/Elsevier/Wiley/Nature/Springer 等）
-  - Paywalled papers: abstract, metadata, and DOI retrievable (ScienceDirect/Elsevier/Wiley/Nature/Springer, etc.)
-- ✅ **仅凭摘要即可判断是否为目标文献**，无需下载或引用全文
-  - **Abstracts alone are sufficient to judge relevance**; full-text download or citation is unnecessary
+- ✅ 开放获取（OA Gold/Green/Hybrid）论文：核实 WebFetch 实际可访问的全文与许可
+  - Open-access (OA Gold/Green/Hybrid) papers: verify full-text access and the license separately
+- ✅ 付费墙内论文：仅使用可核实的公开摘要、元数据、DOI（ScienceDirect/Elsevier/Wiley/Nature/Springer 等）
+  - Paywalled papers: use only accessible abstracts, metadata and DOIs (ScienceDirect/Elsevier/Wiley/Nature/Springer, etc.)
+- ✅ **摘要可用于初筛**。核对定量指标须查阅包含该数值与条件的原始段落或图表
+  - **Use abstracts for screening**. Verify numerical results in the source passage or figure reporting their conditions
 
 ## 不可为 | Out of scope
 - ❌ 不能"API 直连"批量下载付费墙内全文（需机构订阅凭证，本环境无）

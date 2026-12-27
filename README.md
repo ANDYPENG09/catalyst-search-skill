@@ -10,7 +10,7 @@ A catalysis literature search skill. Given a catalyst topic, reaction type, or m
 
 ## Compatibility
 
-Follows the standard [Agent Skills](https://github.com/anthropics/agent-skills) (`SKILL.md`) format.
+Follows the standard [Agent Skills](https://agentskills.io/specification) (`SKILL.md`) format.
 
 | Tool | Status | Note |
 |---|---|---|
@@ -21,7 +21,7 @@ Follows the standard [Agent Skills](https://github.com/anthropics/agent-skills) 
 | WorkBuddy | ✅ | SkillHub ecosystem |
 | QClaw | ✅ | OpenClaw framework |
 | ima | ✅ | Knowledge hub |
-| Codex (OpenAI) | ⚠️ | Non-native; adapt via AGENTS.md |
+| [Codex (OpenAI)](https://developers.openai.com/codex/skills/) | ✅ | Native skill discovery in `~/.agents/skills/catalyst-search/` |
 
 > ⚠️ `catalyst-search` requires `WebSearch` + `WebFetch` support; cannot retrieve without them.
 
@@ -41,6 +41,7 @@ skillhub install catalyst-search
 - `SKILL.md` — skill entry point
 - `references/` — capabilities, reaction systems
 - `templates/` — GB7714 citation, literature matrix
+- [Acidic OER example](examples/acidic-oer.md) — one published experiment with separate electrode and cell results
 
 ## Pairs with
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — catalyst design guidance skill
@@ -61,7 +62,7 @@ skillhub install catalyst-search
 
 ## 兼容性
 
-遵循标准 [Agent Skills](https://github.com/anthropics/agent-skills)（`SKILL.md`）格式。
+遵循标准 [Agent Skills](https://agentskills.io/specification)（`SKILL.md`）格式。
 
 | 工具 | 状态 | 说明 |
 |---|---|---|
@@ -72,7 +73,7 @@ skillhub install catalyst-search
 | WorkBuddy | ✅ | SkillHub 生态 |
 | QClaw | ✅ | OpenClaw 框架 |
 | ima | ✅ | 知识号发布 |
-| Codex (OpenAI) | ⚠️ | 非原生；需经 AGENTS.md 适配 |
+| [Codex (OpenAI)](https://developers.openai.com/codex/skills/) | ✅ | 原生识别 `~/.agents/skills/catalyst-search/` 下的技能 |
 
 > ⚠️ `catalyst-search` 需工具支持 `WebSearch` + `WebFetch`；无此工具的环境下无法检索。
 
@@ -92,6 +93,7 @@ skillhub install catalyst-search
 - `SKILL.md` — skill 入口
 - `references/` — 能力边界、反应体系
 - `templates/` — GB7714 引用、文献矩阵
+- [酸性 OER 示例](examples/acidic-oer.md) — 区分公开论文中的电极与电解槽结果
 
 ## 配套
 [`catalyst-design-skill`](https://github.com/ANDYPENG09/catalyst-design-skill) — 催化剂设计指导技能

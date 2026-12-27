@@ -10,10 +10,10 @@
 ```
 例 | Example:
 ```
-[1] Chen Y, Huang Z, Yu J, et al. Research progress of Pt-based catalysts toward cathodic oxygen reduction reactions for proton exchange membrane fuel cells[J]. Catalysts, 2024, 14(3): 1-20. https://doi.org/10.3390/catal14030150
+[1] He W, Tan X, Guo Y, et al. Grain-Boundary-Rich RuO₂ Porous Nanosheet for Efficient and Stable Acidic Water Oxidation[J]. Angewandte Chemie International Edition, 2024, 63(28): e202405798. https://doi.org/10.1002/anie.202405798
 ```
 
-## 会议 / 团体标准 | Conference / group standard
+## 团体标准 | Group standard
 ```
 [序号] 标准编号 标准名称[S]. 发布年.
 [No.] Standard No. Standard Name[S]. Year.
@@ -35,6 +35,7 @@
 ```
 
 ## 著录要点 | Key rules
+- 期刊采用文章编号时记录原始编号。Use the published article number when the journal uses one in place of a page range.
 - 作者超过 3 人，仅列前 3 人后加 "et al."
   - More than 3 authors: list first 3 then add "et al."
 - 英文作者姓前名后（如 Chen Y）；中文作者全名
