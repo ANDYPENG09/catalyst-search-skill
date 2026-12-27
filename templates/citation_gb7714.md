@@ -24,6 +24,8 @@
 [3] T/CRES 0030—2025 质子交换膜水电解制氢膜电极测试方法[S]. 2025.
 ```
 
+上列题名仅作检索线索。使用前请核实发布方、现行版次、适用范围及具体条款。These titles are discovery leads. Verify publisher, edition, scope and clauses before use.
+
 ## 专利 | Patent
 ```
 [序号] 申请人. 专利名: 专利号[P]. 公告年.
@@ -31,8 +33,10 @@
 ```
 例 | Example:
 ```
-[4] 中汽创智科技有限公司. 一种金属间化合物电催化剂的制备方法: CN117438602A[P]. 2024.
+[4] 温州大学. 一种介孔碳包覆钴铂金属间化合物催化剂的制备方法: CN110404555A[P]. 2019-11-05.
 ```
+
+[专利著录信息 | Patent record](https://patents.google.com/patent/CN110404555A/zh)
 
 ## 著录要点 | Key rules
 - 期刊采用文章编号时记录原始编号。Use the published article number when the journal uses one in place of a page range.

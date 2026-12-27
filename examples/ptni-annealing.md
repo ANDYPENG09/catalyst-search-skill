@@ -6,9 +6,9 @@
 
 ## What the paper reports
 
-Peter Mardle and Shangfeng Du, [Annealing Behaviour of Pt and PtNi Nanowires for Proton Exchange Membrane Fuel Cells](https://doi.org/10.3390/ma11081473), *Materials* 11 (2018), 1473. [Open article](https://pmc.ncbi.nlm.nih.gov/articles/PMC6120042/). © 2018 the authors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This CSV adaptation retains that licence. We transcribed selected numbers from the results text, abbreviated the material names, added column names and condition IDs, and omitted untreated and 72 h cases. No images or digitized curves.
+Peter Mardle and Shangfeng Du, [Annealing Behaviour of Pt and PtNi Nanowires for Proton Exchange Membrane Fuel Cells](https://doi.org/10.3390/ma11081473), *Materials* 11 (2018), 1473. [Open article](https://www.mdpi.com/1996-1944/11/8/1473). © 2018 the authors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This CSV adaptation retains that licence. We transcribed selected numbers from the results text, abbreviated the material names, added column names and condition IDs, and omitted untreated and 72 h cases. No images or digitized curves.
 
-Each `reported_experiment` row represents a material and treatment **within this paper**. The authors describe a common parent Pt nanowire batch in §3.2. We assigned `condition_id` to track each treatment. Counting these six rows as independent syntheses would overstate the sample size. Empty fields mean no matching numerical summary in the cited passages.
+Each `reported_experiment` row represents a material and treatment **within this paper**. The authors describe a common parent Pt nanowire batch in §3.1 (discussion of Fig. 1). We assigned `condition_id` to track each treatment. Counting these six rows as independent syntheses would overstate the sample size. Empty fields mean no matching numerical summary in the cited passages.
 
 | CSV fields | Source and measurement basis |
 | --- | --- |
@@ -18,7 +18,7 @@ Each `reported_experiment` row represents a material and treatment **within this
 | `ecsa_m2_g_Pt` | §2.6 and §3.2, text for Fig. 4b. Hydrogen desorption on the last of three 20 mV/s staircase CVs after cleaning, N₂, 0.05–1.2 V vs RHE. The authors flag possible underestimation. |
 | `orr_sa_uA_cm2_Pt` | §2.6 and §3.2, text for Fig. 4c and discussion of Fig. S5. ORR specific activity per electrochemically active Pt area, µA/cm² Pt. O₂, 20 mV/s, background and resistance correction, Koutecký–Levich analysis at 400, 800, 1200, 1600 and 2000 rpm. §3.2 discusses the current at 0.9 V vs RHE. |
 
-The electrode tests used 25 µg total catalyst on 0.196 cm² glassy carbon in 0.1 M HClO₄ at 25 °C. The assumed Pt mass fractions were 60% for Pt and 56.6% for PtNi. To compare **units** with the analyzer’s mA/cm² Pt divide µA/cm² Pt by 1,000. These summaries lack the raw CV/LSV points and analyzer QC.
+The electrode tests used 25 µg total catalyst on 0.196 cm² glassy carbon in 0.1 M HClO₄ at 25 °C. The assumed Pt mass fractions were 60% for Pt and 56.6% for PtNi. To compare **units** with the analyzer’s mA/cm² Pt divide µA/cm² Pt by 1,000. These summaries lack the raw CV/LSV points and analyzer QC. The 25 µg figure is derived from the reported 5 µL aliquot and 5 mg/mL ink concentration. The treatment descriptions are historical context only.
 
 ## From evidence to a test
 

@@ -15,8 +15,8 @@
   - Include units, test conditions, normalization and an evidence locator for each value. Distinguish electrode and cell data, experiment and calculation. Mark missing details as unreported in the consulted source.
 - **OA状态 | OA status**：已获取 Obtained / 在线 Online / 付费 Paywalled / 手动 Manual
   - 全文开放与许可须单独核实。记录实际访问范围。Verify full-text OA and reuse terms separately. Record what was accessible.
-- **相关性 | Relevance**：由摘要判断（高 / 中 / 低），仅保留"高/中"并剔除仅关键词命中但不相关者
-  - Judged from abstract (High / Medium / Low); keep only High/Medium and drop keyword-only irrelevant hits
+- **相关性 | Relevance** 按实际核实的限定条件标注高、中、低。未核实的候选另列，说明缺项。各支撑结论回指行号，保留相反结果。
+  - Rate High/Medium/Low by verified fit. Keep unverified leads outside the qualifying matrix with gaps. Tie each conclusion to row numbers and preserve opposing results.
 
 ## 配套段落（置于表格之后） | Accompanying sections (after the table)
 - **支撑结论 | Supporting conclusions**：对研究问题的证据总结
